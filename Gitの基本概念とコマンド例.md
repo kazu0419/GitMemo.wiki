@@ -34,7 +34,7 @@
 #### あるプロジェクトをgitのリポジトリ化する時
 ```sh
 # 対象のフォルダ以下をgitのリポジトリ化する (対象のディレクトリ上で実行すること)
-cd {your project path}
+cd '{your project path}'
 git init
 
 # 現在のリポジトリと､github上のリポジトリを一対一対応させる
