@@ -38,7 +38,7 @@ cd '{your project path}'
 git init
 
 # 現在のリポジトリと､github上のリポジトリを一対一対応させる
-git remote add origin {github上のURL}
+git remote add origin {github上のURL} 
 ```
 
 #### ローカルPCの変更を確定し､リモートリポジトリ(GitHub)上まで反映したい時
@@ -75,7 +75,7 @@ git reset --hard origin/master
 
 ```sh
 cd {リポジトリを作りたいディレクトリの1つ上のディレクトリ}
-git clone {github上のURL}
+git clone {github上のURL} ← https://github.com/アカウント名/リポジトリ名.git 
 ```
 
 #### リモートリポジトリ(GitHub上のリポジトリ)の変更を､ローカルPCに取り入れたい時
